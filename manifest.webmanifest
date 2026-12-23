@@ -1,0 +1,17 @@
+{
+  "name": "균파파의 UI 단어장",
+  "short_name": "UI 단어장",
+  "description": "눌러보며 익히는 UX/UI 용어 68가지와 바이브코딩 프롬프트",
+  "lang": "ko",
+  "id": "/ui-terms/",
+  "start_url": "/ui-terms/",
+  "scope": "/ui-terms/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

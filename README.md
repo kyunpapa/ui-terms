@@ -12,3 +12,5 @@
 - `pretendard.woff2` Pretendard 부분 글꼴 (SIL OFL 1.1). 새로 쓴 글자가 글꼴에 없으면 기기의 기본 글꼴로 보입니다.
 
 빌드 과정 없이 GitHub Pages에서 그대로 열립니다.
+
+홈 화면 아이콘은 `apple-touch-icon.png`(아이폰)와 `manifest.webmanifest`, `icon-*.png`(안드로이드)입니다.
