@@ -103,7 +103,7 @@ async function copy(text, btn) {
     try { ok = document.execCommand('copy'); } catch {} a.remove(); btn.focus({ preventScroll: true });
   }
   if (!ok) return say('복사하지 못했습니다. 문장을 직접 선택해 복사해 주세요.');
-  const t = btn.dataset.t ||= btn.textContent; btn.textContent = '복사했습니다'; clearTimeout(btn._t); btn._t = setTimeout(() => btn.textContent = t, 1600);
+  const t = btn.dataset.t ||= btn.textContent; btn.style.minWidth = btn.offsetWidth + 'px'; btn.setAttribute('aria-live', 'polite'); btn.textContent = '복사했습니다'; clearTimeout(btn._t); btn._t = setTimeout(() => btn.textContent = t, 1600);
 }
 function seg(root, cb) { root.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; [...root.querySelectorAll('button')].forEach(x => { x.classList.toggle('on', x === b); x.setAttribute('aria-pressed', x === b); }); cb([...root.querySelectorAll('button')].indexOf(b), b); }); }
 
